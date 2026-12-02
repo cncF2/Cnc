@@ -1,2 +1,0 @@
-# Cnc
-Cnc data
